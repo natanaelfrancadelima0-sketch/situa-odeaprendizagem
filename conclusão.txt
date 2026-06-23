@@ -1,0 +1,1 @@
+O termo versionamento de conclusão de origem geralmente se refere à rastreabilidade de código-fonte em sistemas de controle de versão (como o Git) ou ao gerenciamento de fluxos de conclusão de tarefas em programação assíncrona, onde determinar a "origem" de um resultado ou alteração é vital.
